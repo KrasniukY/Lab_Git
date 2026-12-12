@@ -1,1 +1,1 @@
-# Lab_Git User input the values of n and x,and programm is calculate value of y and value of p and output the result on the console app
+# Lab_Git 
